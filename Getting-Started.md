@@ -1,9 +1,20 @@
+## Installation
+
+The easiest way to install Desmond is with composer, so that's what we'll do. You can also just clone the repo for the latest development version.
+
+```
+composer require archer70/desmond
+composer install
+```
+
+## Quick Guide
+
 Desmond, being a Lisp, is quite an easy language to learn, as the syntax is extremely simple. This is due to the fact that language structure and data are treated as if they are the same thing.
 
 Start up a REPL (Read, Eval, Print, Loop) to follow a long.
 
 ```bash
-$ php repl.php
+$ vendor/bin/desmond --repl
 ```
 
 Once you've got a REPL fired up, you can write the following code examples into it to get their output.
