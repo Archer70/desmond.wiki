@@ -11,7 +11,7 @@ composer install
 
 Desmond, being a Lisp, is quite an easy language to learn, as the syntax is extremely simple. This is due to the fact that language structure and data are treated as if they are the same thing.
 
-Start up a REPL (Read, Eval, Print, Loop) to follow a long.
+Start up a REPL (Read, Eval, Print, Loop) to follow along.
 
 ```bash
 $ vendor/bin/desmond --repl
@@ -130,7 +130,7 @@ Functions are pieces of data that store code to execute at a later time. Desmond
 ;#> 10
 ```
 
-In this case, we're calling the `+` function, which takes all the number arguments and adds them in sequence. In other languages, this would llok more like `1 + 2 + 3 + 4`.
+In this case, we're calling the `+` function, which takes all the number arguments and adds them in sequence. In other languages, this would look more like `1 + 2 + 3 + 4`.
 
 ### Lambdas
 Lambdas are special functions that you define, but don't necessarily call right away. And, interestingly, you use a function (`lambda`) to do so.
@@ -140,7 +140,7 @@ Lambdas are special functions that you define, but don't necessarily call right 
 ;#> <#function>
 ```
 
-Here we've declared an anonymous function (doesn't have a name). The first argument is a Vector, which we've seen. It lists the Symbols that the function is using as arguments. The second argument is the body of the function to execute when you call it. In this case, it's the `print-line` function that uses those symbols we just listed.
+Here we've declared an anonymous function (doesn't have a name). The first argument is a Vector, which we've seen. It lists the Symbols that the function is using as parameters. The second argument is the body of the function to execute when you call it. In this case, it's the `print-line` function that uses those symbols we just listed.
 
 Now you'll notice that the return value isn't the printed string "Hello, name", it's actually the function itself. What we're going to do now is actually execute the function.
 
